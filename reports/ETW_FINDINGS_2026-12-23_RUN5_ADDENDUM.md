@@ -49,6 +49,10 @@ Chronological observations by same handle:
 
 This is stronger than the initial byte-sequence observation: PORT5 records a repeated, very short-lived connection/disconnection cycle on the Windows host side. It does **not** establish that this is the user's separate symptom of a session that runs for a while and then randomly disconnects. It may represent a different test state, repeated reconnection behavior, or a separate failure mode.
 
+## TB_USB5 provider result
+
+`TB_USB5_disconnect.xml` contains only three events: two ETW session/metadata records and one BTHUSB diagnostic event (Event ID 1) at `2026-12-23T11:54:55.950015600+07:59`. That diagnostic event reports USB vendor `0x8087`, device `0x0029`, and selective suspend enabled. It is controller capability/configuration information, not a suspend/resume transition, USB removal, controller reset, or proof that selective suspend caused the BLE connection churn.
+
 ## Protocol interpretation boundary
 
 The Bluetooth Core specification defines reason `0x3E` as “Connection Failed to be Established / Synchronization Timeout”; its description concerns the Link Layer failing to establish a connection or synchronize within the relevant procedure. See the [Bluetooth SIG controller error code definition](https://www.bluetooth.com/wp-content/uploads/Files/Specification/HTML/Core_v7.0/out/en/architecture%2C-change-history%2C-and-conventions/controller-error-codes.html).
@@ -63,11 +67,12 @@ The capture's sequence is unusual: HCI reports a successful LE Enhanced Connecti
 4. Explain the apparent contradiction between successful LE Enhanced Connection Complete (status `0x00`) and a Disconnection Complete about 76–91 ms later with reason `0x3E`. Is this a legitimate controller/peer sequence, a Windows stack/controller issue, or a capture/interpretation issue?
 5. Determine whether raw peer-address bytes `91 D6 8D 2F 37 28` identify the Navio device under test. Do not infer identity from the filename, product advertisement alone, or connection handle.
 6. Determine whether this rapid connection churn belongs to the same test and symptom as the reported desktop connection that remains active for a while before randomly disconnecting.
-7. Keep this Windows reason `0x3E` separate from ESP32-side NimBLE `reason=520 / 0x208` (HCI `0x08`). No shared clock or proven connection identity links them.
+7. Explain whether the USB5 BTHUSB diagnostic event has any relevance beyond reporting adapter configuration; do not mistake selective-suspend enabled state for an actual suspend event.
+8. Keep this Windows reason `0x3E` separate from ESP32-side NimBLE `reason=520 / 0x208` (HCI `0x08`). No shared clock or proven connection identity links them.
 
 ## Limits
 
 - This is a Windows-side ETW export, not an ESP32 UART log.
 - It records a rapid repeated connect/disconnect sequence; it does not by itself prove the cause of the separate long-running established-session disconnect symptom.
-- `TB_USB5_disconnect.xml` is a short BTHUSB export; inspect it alongside the HCIRAW export but do not infer a BLE disconnect from USB-provider events alone.
+- `TB_USB5_disconnect.xml` is a short BTHUSB export with one controller-information event; it does not establish a USB reset or BLE disconnect cause.
 - Preserve the source timestamp offset `+07:59`; do not silently normalize it.
