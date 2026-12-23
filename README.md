@@ -10,6 +10,10 @@ This public repository contains an evidence package for independent review of an
 
 Source snapshots are copied verbatim from their recorded commits. Existing identifiers and log strings remain unchanged to preserve source fidelity.
 
+## Public source snapshot package
+
+The complete Run 4 and Run 5 source files needed for the firmware-side review are copied into `source/run4/` and `source/run5/`. Reviewers must use only these public copies; they do not need and must not be asked to access any other repository. See [`source/SOURCE_SNAPSHOT_MANIFEST.md`](source/SOURCE_SNAPSHOT_MANIFEST.md) for exact source commits, per-file blob hashes, and the Run 4/Run 5 comparison. The only source file changed between those two firmware commits is `src/hid/BleTransport.cpp` (3 additions, 2 deletions).
+
 ## Original firmware provenance
 
 | Version | Source commit | Actions run | Artifact ID | Size | SHA-256 |
