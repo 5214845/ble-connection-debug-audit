@@ -42,3 +42,6 @@ For the Windows disconnect symptom and the later PORT5 capture, start with `task
 ## Android BLE APK handshake evidence
 
 A distilled evidence package for independent analysis of the Android application's FFF2 first-stage handshake is available at [`evidence/android-ble/ANDROID_BLE_APK_STATIC_ANALYSIS_EVIDENCE.md`](evidence/android-ble/ANDROID_BLE_APK_STATIC_ANALYSIS_EVIDENCE.md). It records the Java parser field offsets, version gate, model-map findings, Native challenge call path, asset lookup behavior, and Run 7 / Run 8 observations. The original APK, decompilation tree, native libraries, and proprietary assets are not included.
+
+
+The corresponding execution brief for an independent, read-only APK audit is [`evidence/android-ble/ANDROID_BLE_APK_STATIC_AUDIT_TASK.md`](evidence/android-ble/ANDROID_BLE_APK_STATIC_AUDIT_TASK.md). Auditors should follow this task brief, read the evidence package first, and submit a separately named Markdown report under `reports/android-ble/`.
