@@ -32,3 +32,7 @@ Windows ETW XML exports from the user's BLE disconnect investigation are stored 
 
 ## Independent audit entry point
 For a focused review of the Windows audible device-removal/reconnect symptom, start with `tasks/INDEPENDENT_AUDIT_TASK_2026-12-23.md`. It supplements the broader Run 4 / Run 5 audit task and explicitly asks the reviewer to inspect raw HCIRAW/BIP payloads for HCI Disconnection Complete rather than guessing from rendered event names.
+
+
+## Firmware image files
+The repository root contains `Run4-4dde8146.bin` and `Run5-c74d65c1.bin`. Their SHA-256 values are recorded in the provenance table above. Reviewers should verify the hash before analysis and must not treat either image as a build input.
