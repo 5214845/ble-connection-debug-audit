@@ -25,7 +25,10 @@ Hashes are for the original firmware images extracted from their respective Acti
 - These observations do not identify whether a disconnect is initiated by the peripheral, the host, or a link supervision timeout.
 - Run 5 changes the connection-filter setting in the BLE advertising path. This is not equivalent to disabling bonding or security.
 
-See `tasks/INDEPENDENT_AUDIT_TASK.md` and `reports/OBSERVED_BEHAVIOR.md`.
+See `tasks/INDEPENDENT_AUDIT_TASK.md`, `tasks/INDEPENDENT_AUDIT_TASK_2026-12-23.md`, `reports/OBSERVED_BEHAVIOR.md`, and `reports/ETW_FINDINGS_2026-12-23.md`.
 
-## Firmware payload status
-The original image hashes and immutable Actions artifact IDs are recorded above. The original binary payloads have not yet been committed to this repository; the available GitHub connection can retrieve the artifacts but does not expose a direct binary-asset upload operation. Source and audit materials are being added first.
+## Windows ETW evidence
+Windows ETW XML exports from the user's BLE disconnect investigation are stored under `evidence/windows-etw/`. The set includes the initial provider captures, the full exports, the second multi-provider capture, and the later `TB_PORT3_disconnect.xml` export. See `reports/ETW_FINDINGS_2026-12-23.md` for the capture summary, exact protocol bytes, limitations, and interpretation boundaries. The XML `LogFileNameString` field was reduced to the capture filename to avoid publishing the user's local desktop path; event payloads and timestamps were retained.
+
+## Independent audit entry point
+For a focused review of the Windows audible device-removal/reconnect symptom, start with `tasks/INDEPENDENT_AUDIT_TASK_2026-12-23.md`. It supplements the broader Run 4 / Run 5 audit task and explicitly asks the reviewer to inspect raw HCIRAW/BIP payloads for HCI Disconnection Complete rather than guessing from rendered event names.
