@@ -38,3 +38,7 @@ The XML `LogFileNameString` field was reduced to the capture filename to avoid p
 
 ## Independent audit entry point
 For the Windows disconnect symptom and the later PORT5 capture, start with `tasks/INDEPENDENT_AUDIT_TASK_2026-12-23.md`. It supplements the broader Run 4 / Run 5 source audit in `tasks/INDEPENDENT_AUDIT_TASK.md`.
+
+## Android BLE APK handshake evidence
+
+A distilled evidence package for independent analysis of the Android application's FFF2 first-stage handshake is available at [`evidence/android-ble/ANDROID_BLE_APK_STATIC_ANALYSIS_EVIDENCE.md`](evidence/android-ble/ANDROID_BLE_APK_STATIC_ANALYSIS_EVIDENCE.md). It records the Java parser field offsets, version gate, model-map findings, Native challenge call path, asset lookup behavior, and Run 7 / Run 8 observations. The original APK, decompilation tree, native libraries, and proprietary assets are not included.
