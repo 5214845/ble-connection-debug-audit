@@ -1,0 +1,1657 @@
+<Events>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Guid="{9e814aad-3204-11d2-9a82-006008a86939}" />
+		<EventID>0</EventID>
+		<Version>2</Version>
+		<Level>0</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x0</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:44.145669900+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="35012" ThreadID="37312" ProcessorID="0" KernelTime="0" UserTime="0" />
+		<Channel />
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BufferSize">    8192</Data>
+		<Data Name="Version">83951626</Data>
+		<Data Name="ProviderVersion">   19045</Data>
+		<Data Name="NumberOfProcessors">      16</Data>
+		<Data Name="EndTime">134424658895168230</Data>
+		<Data Name="TimerResolution">  156250</Data>
+		<Data Name="MaxFileSize">       0</Data>
+		<Data Name="LogFileMode">0x0</Data>
+		<Data Name="BuffersWritten">       9</Data>
+		<Data Name="StartBuffers">       1</Data>
+		<Data Name="PointerSize">       8</Data>
+		<Data Name="EventsLost">       0</Data>
+		<Data Name="CPUSpeed">    2895</Data>
+		<Data Name="LoggerName">0x9</Data>
+		<Data Name="LogFileName">0x6</Data>
+		<Data Name="BootTime">134419421965000000</Data>
+		<Data Name="PerfFreq">10000000</Data>
+		<Data Name="StartTime">134424658041456699</Data>
+		<Data Name="ReservedFlags">0x1</Data>
+		<Data Name="BuffersLost">       0</Data>
+		<Data Name="SessionNameString">TB_USB2</Data>
+		<Data Name="LogFileNameString">TB_USB2_000001.etl</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Opcode>Header</Opcode>
+		<Provider>MSNT_SystemTrace</Provider>
+		<EventName xmlns="http://schemas.microsoft.com/win/2004/08/events/trace">EventTrace</EventName>
+	</RenderingInfo>
+	<ExtendedTracingInfo xmlns="http://schemas.microsoft.com/win/2004/08/events/trace">
+		<EventGuid>{68fdd900-4a3e-11d1-84f4-0000f80464e3}</EventGuid>
+	</ExtendedTracingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Guid="{9e814aad-3204-11d2-9a82-006008a86939}" />
+		<EventID>0</EventID>
+		<Version>2</Version>
+		<Level>0</Level>
+		<Task>0</Task>
+		<Opcode>80</Opcode>
+		<Keywords>0x0</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:44.145669900+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="35012" ThreadID="37312" ProcessorID="0" KernelTime="0" UserTime="0" />
+		<Channel />
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="EventVersion">0</Data>
+		<Data Name="Reserved">0</Data>
+		<Data Name="PartitionType">       0</Data>
+		<Data Name="QpcOffsetFromRoot">0</Data>
+		<Data Name="PartitionId"></Data>
+		<Data Name="ParentId"></Data>
+		<Data Name="win:ExtraPayload" Type="win:ErrorMoreData">0x00000000000000000000000000000000000000000000000000000000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Opcode>PartitionInfoExtensionV2</Opcode>
+		<Provider>MSNT_SystemTrace</Provider>
+		<EventName xmlns="http://schemas.microsoft.com/win/2004/08/events/trace">EventTrace</EventName>
+	</RenderingInfo>
+	<ExtendedTracingInfo xmlns="http://schemas.microsoft.com/win/2004/08/events/trace">
+		<EventGuid>{68fdd900-4a3e-11d1-84f4-0000f80464e3}</EventGuid>
+	</ExtendedTracingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>1</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>1</Task>
+		<Opcode>14</Opcode>
+		<Keywords>0x8000000000000001</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:44.146672200+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="35012" ThreadID="37312" ProcessorID="10" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Diagnostic</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<ComplexData Name="fid_BTHUSB_HC">
+			<Data Name="USBVendorId">0x8087</Data>
+			<Data Name="USBDeviceId">0x29</Data>
+		</ComplexData>
+		<ComplexData Name="fid_BTHUSB_HC_SELECTIVE_SUSPEND">
+			<Data Name="RemoteWakeCapable">true</Data>
+			<Data Name="SelfPoweredCapable">true</Data>
+			<Data Name="SelfPoweredStatus">true</Data>
+			<Data Name="SelectiveSuspendDisabledViaRegistry">false</Data>
+			<Data Name="SelectiveSuspendEnabled">true</Data>
+		</ComplexData>
+		<Data Name="fid_BTHUSB_HC_Pdo_Name">\Device\USBPDO-7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Information </Opcode>
+		<Keywords>
+			<Keyword>Diagnostic</Keyword>
+		</Keywords>
+		<Task>Radio Host Controller </Task>
+		<Message>Radio Host Controller Information </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.846110500+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_Length">       9</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.849793200+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9b71-298ac08ddd01}" />
+		<Execution ProcessID="4" ThreadID="124" ProcessorID="0" KernelTime="1407570" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       6</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.849839700+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="12" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_Length">       5</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.852776400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9c71-298ac08ddd01}" />
+		<Execution ProcessID="4" ThreadID="124" ProcessorID="0" KernelTime="1407570" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.852811600+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="5" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_Length">      11</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.855784600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9d71-298ac08ddd01}" />
+		<Execution ProcessID="4" ThreadID="124" ProcessorID="0" KernelTime="1407570" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       6</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.855818400+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="5" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_Length">       9</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.858794000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9e71-298ac08ddd01}" />
+		<Execution ProcessID="4" ThreadID="124" ProcessorID="0" KernelTime="1407570" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       6</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.894817700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9f71-298ac08ddd01}" />
+		<Execution ProcessID="4" ThreadID="124" ProcessorID="0" KernelTime="1407615" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">      59</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.958782800+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="0" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_Length">       9</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.961788600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-a471-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392920605" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       6</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.961849400+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="12" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_Length">       5</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.964776800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-a571-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392920605" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.964830500+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="12" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_Length">      11</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.967784300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-a671-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392920605" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       6</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.967843800+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="12" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_Length">       9</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.970778000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-a771-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392920620" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       6</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.116772800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="11" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      13</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.120792900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-4172-298ac08ddd01}" />
+		<Execution ProcessID="20724" ThreadID="21312" ProcessorID="0" KernelTime="19785" UserTime="45750" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.134788800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-4272-298ac08ddd01}" />
+		<Execution ProcessID="20724" ThreadID="21312" ProcessorID="0" KernelTime="19785" UserTime="45765" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">3</Data>
+		<Data Name="BIP_Length">       9</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.503912400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000f-bb26-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="1" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_Length">     251</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.506791100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-6672-298ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="37220" ProcessorID="0" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       6</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.506827500+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000f-bb26-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_Length">       4</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.509820300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-6772-298ac08ddd01}" />
+		<Execution ProcessID="23356" ThreadID="42656" ProcessorID="0" KernelTime="225" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       6</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.272033900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="0" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      19</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.280784900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-6773-298ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="37588" ProcessorID="0" KernelTime="660" UserTime="1140" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.295040700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-6873-298ac08ddd01}" />
+		<Execution ProcessID="42368" ThreadID="46652" ProcessorID="0" KernelTime="0" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">3</Data>
+		<Data Name="BIP_Length">      37</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.206119500+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000f-bb26-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="12" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_Length">       4</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.209803800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9f74-298ac08ddd01}" />
+		<Execution ProcessID="46088" ThreadID="3564" ProcessorID="0" KernelTime="30" UserTime="405" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       6</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.894938100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.894967800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.894979800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.910798300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b177-298ac08ddd01}" />
+		<Execution ProcessID="42368" ThreadID="41608" ProcessorID="0" KernelTime="15" UserTime="660" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.910827800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="42368" ThreadID="41608" ProcessorID="0" KernelTime="15" UserTime="660" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.911786000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b277-298ac08ddd01}" />
+		<Execution ProcessID="23068" ThreadID="11096" ProcessorID="0" KernelTime="147315" UserTime="3051240" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.911807800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="23068" ThreadID="11096" ProcessorID="0" KernelTime="147315" UserTime="3051240" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      25</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.912786300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b377-298ac08ddd01}" />
+		<Execution ProcessID="45032" ThreadID="43368" ProcessorID="0" KernelTime="180" UserTime="1545" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.925789800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b477-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392924535" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.926786400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b577-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392924535" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.539930100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.539952800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.539964400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.550829800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b078-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.550866800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.551779300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b178-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.551805300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      25</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.552770000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b278-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.565777000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b378-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926410" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.580786200+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b478-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926425" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.140901400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="8" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.140929900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="8" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.140939400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="8" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.150783000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-907b-298ac08ddd01}" />
+		<Execution ProcessID="25872" ThreadID="2072" ProcessorID="0" KernelTime="60090" UserTime="7950" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.150803100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="25872" ThreadID="2072" ProcessorID="0" KernelTime="60090" UserTime="7950" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      31</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.151769100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-917b-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392929035" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>2</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.151778800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392929035" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">4</Data>
+		<Data Name="BIP_Length">      25</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Sending BIP to USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.165793400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-937b-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392929050" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.166770700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-947b-298ac08ddd01}" />
+		<Execution ProcessID="35976" ThreadID="46720" ProcessorID="0" KernelTime="285" UserTime="60" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHUSB" Guid="{33693e1d-246a-471b-83be-3e75f47a832d}" />
+		<EventID>3</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.167774800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-957b-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392929050" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Performance</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_Length">       7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>Information </Level>
+		<Opcode>Info </Opcode>
+		<Message>BTHUSB Receiving BIP from USB </Message>
+		<Channel>Microsoft-Windows-BTH-BTHUSB/Operational </Channel>
+	</RenderingInfo>
+</Event>
+</Events>
