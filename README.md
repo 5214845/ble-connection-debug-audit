@@ -36,3 +36,8 @@ For a focused review of the Windows audible device-removal/reconnect symptom, st
 
 ## Firmware image files
 The repository root contains `Run4-4dde8146.bin` and `Run5-c74d65c1.bin`. Their SHA-256 values are recorded in the provenance table above. Reviewers should verify the hash before analysis and must not treat either image as a build input.
+
+
+## Later disconnect capture — TB_PORT5
+
+Additional raw Windows ETW exports from `tbc/手动上传/蓝牙断连/` are copied to `evidence/windows-etw/TB_PORT5_disconnect.xml` and `TB_USB5_disconnect.xml`. Event payloads and timestamps are retained; only the local ETL path in `LogFileNameString` metadata is reduced to the filename. See `reports/ETW_FINDINGS_2026-12-23_RUN5_ADDENDUM.md` for provenance and an explicitly provisional HCIRAW observation. These are Windows ETW exports, not ESP32 UART logs.
