@@ -1,0 +1,3705 @@
+<Events>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Guid="{9e814aad-3204-11d2-9a82-006008a86939}" />
+		<EventID>0</EventID>
+		<Version>2</Version>
+		<Level>0</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x0</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:43.157190700+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="35012" ThreadID="27480" ProcessorID="0" KernelTime="0" UserTime="0" />
+		<Channel />
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="BufferSize">    8192</Data>
+		<Data Name="Version">83951626</Data>
+		<Data Name="ProviderVersion">   19045</Data>
+		<Data Name="NumberOfProcessors">      16</Data>
+		<Data Name="EndTime">134424658885040429</Data>
+		<Data Name="TimerResolution">  156250</Data>
+		<Data Name="MaxFileSize">       0</Data>
+		<Data Name="LogFileMode">0x0</Data>
+		<Data Name="BuffersWritten">      17</Data>
+		<Data Name="StartBuffers">       1</Data>
+		<Data Name="PointerSize">       8</Data>
+		<Data Name="EventsLost">       0</Data>
+		<Data Name="CPUSpeed">    2895</Data>
+		<Data Name="LoggerName">0x9</Data>
+		<Data Name="LogFileName">0x6</Data>
+		<Data Name="BootTime">134419421965000000</Data>
+		<Data Name="PerfFreq">10000000</Data>
+		<Data Name="StartTime">134424658031571907</Data>
+		<Data Name="ReservedFlags">0x1</Data>
+		<Data Name="BuffersLost">       0</Data>
+		<Data Name="SessionNameString">TB_PORT2</Data>
+		<Data Name="LogFileNameString">TB_PORT2_000001.etl</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Opcode>Header</Opcode>
+		<Provider>MSNT_SystemTrace</Provider>
+		<EventName xmlns="http://schemas.microsoft.com/win/2004/08/events/trace">EventTrace</EventName>
+	</RenderingInfo>
+	<ExtendedTracingInfo xmlns="http://schemas.microsoft.com/win/2004/08/events/trace">
+		<EventGuid>{68fdd900-4a3e-11d1-84f4-0000f80464e3}</EventGuid>
+	</ExtendedTracingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Guid="{9e814aad-3204-11d2-9a82-006008a86939}" />
+		<EventID>0</EventID>
+		<Version>2</Version>
+		<Level>0</Level>
+		<Task>0</Task>
+		<Opcode>80</Opcode>
+		<Keywords>0x0</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:43.157190700+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="35012" ThreadID="27480" ProcessorID="0" KernelTime="0" UserTime="0" />
+		<Channel />
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="EventVersion">0</Data>
+		<Data Name="Reserved">0</Data>
+		<Data Name="PartitionType">       0</Data>
+		<Data Name="QpcOffsetFromRoot">0</Data>
+		<Data Name="PartitionId"></Data>
+		<Data Name="ParentId"></Data>
+		<Data Name="win:ExtraPayload" Type="win:ErrorMoreData">0x00000000000000000000000000000000000000000000000000000000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Opcode>PartitionInfoExtensionV2</Opcode>
+		<Provider>MSNT_SystemTrace</Provider>
+		<EventName xmlns="http://schemas.microsoft.com/win/2004/08/events/trace">EventTrace</EventName>
+	</RenderingInfo>
+	<ExtendedTracingInfo xmlns="http://schemas.microsoft.com/win/2004/08/events/trace">
+		<EventGuid>{68fdd900-4a3e-11d1-84f4-0000f80464e3}</EventGuid>
+	</ExtendedTracingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.662297900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-32ab-048ac08ddd01}" />
+		<Execution ProcessID="42368" ThreadID="40868" ProcessorID="6" KernelTime="420" UserTime="1170" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.846103800+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_DataLen">       9</Data>
+		<Data Name="BIP_Data">0x422006000000000000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.849797900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9b71-298ac08ddd01}" />
+		<Execution ProcessID="4" ThreadID="124" ProcessorID="0" KernelTime="1407570" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       6</Data>
+		<Data Name="BIP_Data">0x0E0402422000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.849833700+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="12" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_DataLen">       5</Data>
+		<Data Name="BIP_Data">0x1EFC020500</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.852779500+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9c71-298ac08ddd01}" />
+		<Execution ProcessID="4" ThreadID="124" ProcessorID="0" KernelTime="1407570" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x0E05011EFC0005</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.852805500+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="5" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_DataLen">      11</Data>
+		<Data Name="BIP_Data">0x41200800000101BD001D00</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.855787900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9d71-298ac08ddd01}" />
+		<Execution ProcessID="4" ThreadID="124" ProcessorID="0" KernelTime="1407570" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       6</Data>
+		<Data Name="BIP_Data">0x0E0401412000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.855813300+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="5" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_DataLen">       9</Data>
+		<Data Name="BIP_Data">0x422006010000000000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.858797900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9e71-298ac08ddd01}" />
+		<Execution ProcessID="4" ThreadID="124" ProcessorID="0" KernelTime="1407570" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       6</Data>
+		<Data Name="BIP_Data">0x0E0402422000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.894821400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9f71-298ac08ddd01}" />
+		<Execution ProcessID="4" ThreadID="124" ProcessorID="0" KernelTime="1407615" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">      59</Data>
+		<Data Name="BIP_Data">0x3E390D0113000017A90A00E0C70100FF7FB10000000000000000001F0201061107983CB7B3FD605EBE2C454C14F1AB592709FF525917A90A00E0C7</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.958778300+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="0" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_DataLen">       9</Data>
+		<Data Name="BIP_Data">0x422006000000000000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.961791800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-a471-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392920605" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       6</Data>
+		<Data Name="BIP_Data">0x0E0402422000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.961843300+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="12" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_DataLen">       5</Data>
+		<Data Name="BIP_Data">0x1EFC020501</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.964779500+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-a571-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392920605" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x0E05011EFC0005</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.964823800+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="12" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_DataLen">      11</Data>
+		<Data Name="BIP_Data">0x412008000101004C023C00</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.967787200+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-a671-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392920605" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       6</Data>
+		<Data Name="BIP_Data">0x0E0401412000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.967837500+07:59" />
+		<Correlation ActivityID="{00000000-0000-0000-0000-000000000000}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="12" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_DataLen">       9</Data>
+		<Data Name="BIP_Data">0x422006010000000000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:52.970781000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-a771-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392920620" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       6</Data>
+		<Data Name="BIP_Data">0x0E0402422000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.116745000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="11" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.116765200+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="11" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">9</Data>
+		<Data Name="PDU_Length">5</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">13</Data>
+		<Data Name="Data">0x010E090005000400122E000100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.116858700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="20724" ThreadID="21312" ProcessorID="0" KernelTime="19785" UserTime="45750" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">9</Data>
+		<Data Name="PDU_Length">5</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">13</Data>
+		<Data Name="Data">0x010E090005000400122E000100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.120795700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-4172-298ac08ddd01}" />
+		<Execution ProcessID="20724" ThreadID="21312" ProcessorID="0" KernelTime="19785" UserTime="45750" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.134791300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-4272-298ac08ddd01}" />
+		<Execution ProcessID="20724" ThreadID="21312" ProcessorID="0" KernelTime="19785" UserTime="45765" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">3</Data>
+		<Data Name="BIP_DataLen">       9</Data>
+		<Data Name="BIP_Data">0x012E05000100040013</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>264</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.134794400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-4272-298ac08ddd01}" />
+		<Execution ProcessID="20724" ThreadID="21312" ProcessorID="0" KernelTime="19785" UserTime="45765" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x2</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">5</Data>
+		<Data Name="PDU_Length">1</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">9</Data>
+		<Data Name="Data">0x012E05000100040013</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#35835;&#21462; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.500570600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="28824" ProcessorID="10" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.503906400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000f-bb26-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="1" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_DataLen">     251</Data>
+		<Data Name="BIP_Data">0x130CF84445534B544F502D4E4954375641380000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.506794600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-6672-298ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="37220" ProcessorID="0" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       6</Data>
+		<Data Name="BIP_Data">0x0E0401130C00</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.506821300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000f-bb26-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_DataLen">       4</Data>
+		<Data Name="BIP_Data">0x1A0C0103</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.509824700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-6772-298ac08ddd01}" />
+		<Execution ProcessID="23356" ThreadID="42656" ProcessorID="0" KernelTime="225" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       6</Data>
+		<Data Name="BIP_Data">0x0E04021A0C00</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.510809200+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="5" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.511447300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="2" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.511449400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="37588" ProcessorID="3" KernelTime="510" UserTime="630" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.511822800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="8" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.512222900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="0" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.512633200+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="12" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.513131400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="4" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.513438300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="4" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.513711000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="4" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:54.605439700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="37588" ProcessorID="9" KernelTime="525" UserTime="675" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:55.015367300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="8" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:55.015596000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="8" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.008762200+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="3" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.009077500+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="43496" ProcessorID="6" KernelTime="30" UserTime="15" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.009091100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="12" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.009330600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="43496" ProcessorID="6" KernelTime="30" UserTime="15" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.272002200+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="0" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.272021700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="0" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">15</Data>
+		<Data Name="PDU_Length">11</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">19</Data>
+		<Data Name="Data">0x010E0F000B0004005230005500078894001AFE</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.272132100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="0" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">15</Data>
+		<Data Name="PDU_Length">11</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">19</Data>
+		<Data Name="Data">0x010E0F000B0004005230005500078894001AFE</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.280788100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-6773-298ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="37588" ProcessorID="0" KernelTime="660" UserTime="1140" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.295045200+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-6873-298ac08ddd01}" />
+		<Execution ProcessID="42368" ThreadID="46652" ProcessorID="0" KernelTime="0" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">3</Data>
+		<Data Name="BIP_DataLen">      37</Data>
+		<Data Name="BIP_Data">0x012E21001D0004001B2D0007CA31781BB2B5DB1DD56C07F000000000000001000302040000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>264</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.295050000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-6873-298ac08ddd01}" />
+		<Execution ProcessID="42368" ThreadID="46652" ProcessorID="0" KernelTime="0" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x2</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">33</Data>
+		<Data Name="PDU_Length">29</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">37</Data>
+		<Data Name="Data">0x012E21001D0004001B2D0007CA31781BB2B5DB1DD56C07F000000000000001000302040000</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#35835;&#21462; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.502290500+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="11" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:56.502569300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0006-77ae-008ac08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="49616" ProcessorID="11" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.143394600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="15136" ProcessorID="12" KernelTime="780" UserTime="75" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.143747000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="15136" ProcessorID="13" KernelTime="780" UserTime="75" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.144200000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="15136" ProcessorID="13" KernelTime="780" UserTime="75" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.144559100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="15136" ProcessorID="13" KernelTime="780" UserTime="75" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.144928800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="15136" ProcessorID="13" KernelTime="780" UserTime="75" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.145533500+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="15136" ProcessorID="15" KernelTime="780" UserTime="75" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.145947600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="15136" ProcessorID="15" KernelTime="780" UserTime="75" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.146267800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="15136" ProcessorID="15" KernelTime="780" UserTime="75" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>310</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.157669400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000a-9cc3-158bc08ddd01}" />
+		<Execution ProcessID="9304" ThreadID="37588" ProcessorID="11" KernelTime="660" UserTime="1275" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="RadioState">       2</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>RM_QUERY_RADIO_STATE </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.206111300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000f-bb26-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="12" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">1</Data>
+		<Data Name="BIP_DataLen">       4</Data>
+		<Data Name="BIP_Data">0x1A0C0102</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:16:59.209807600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-9f74-298ac08ddd01}" />
+		<Execution ProcessID="46088" ThreadID="3564" ProcessorID="0" KernelTime="30" UserTime="405" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">0</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       6</Data>
+		<Data Name="BIP_Data">0x0E04021A0C00</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.831693200+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="5" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.838111500+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="4" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.844152300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="14" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.850503000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="7" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.857752700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="12" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.894933600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000B5005D0400050006000700080009000B000C000D</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.894966100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000000E000F0026002700280029003B003C003D003E</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.894978600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000003F004000410042004300440045004600470048</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.895011900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392924520" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000B5005D0400050006000700080009000B000C000D</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.895073700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392924520" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000000E000F0026002700280029003B003C003D003E</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.895142700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392924520" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000003F004000410042004300440045004600470048</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.910802700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b177-298ac08ddd01}" />
+		<Execution ProcessID="42368" ThreadID="41608" ProcessorID="0" KernelTime="15" UserTime="660" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.910822500+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="42368" ThreadID="41608" ProcessorID="0" KernelTime="15" UserTime="660" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B00170004005230000049004A004B004C004D004E004F005000510052</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.910905600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="42368" ThreadID="41608" ProcessorID="0" KernelTime="15" UserTime="660" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B00170004005230000049004A004B004C004D004E004F005000510052</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.911788800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b277-298ac08ddd01}" />
+		<Execution ProcessID="23068" ThreadID="11096" ProcessorID="0" KernelTime="147315" UserTime="3051240" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.911804200+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="23068" ThreadID="11096" ProcessorID="0" KernelTime="147315" UserTime="3051240" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">21</Data>
+		<Data Name="PDU_Length">17</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">25</Data>
+		<Data Name="Data">0x010E1500110004005230000053005400A800A900AA00AB00FE</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.911871800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="23068" ThreadID="11096" ProcessorID="0" KernelTime="147315" UserTime="3051240" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">21</Data>
+		<Data Name="PDU_Length">17</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">25</Data>
+		<Data Name="Data">0x010E1500110004005230000053005400A800A900AA00AB00FE</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.912789000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b377-298ac08ddd01}" />
+		<Execution ProcessID="45032" ThreadID="43368" ProcessorID="0" KernelTime="180" UserTime="1545" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.925793100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b477-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392924535" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:02.926789600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b577-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392924535" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.476861800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="2" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.483379800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="3" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.490256000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="8" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.496394800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="4" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.502403900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="7" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.539921500+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000B5005D0400050006000700080009080B080C080D</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.539949100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000080E080F0826082708280829083B003C003D003E</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.539960600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="14" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000003F004000410042004300440045084608470848</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.539999400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926380" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000B5005D0400050006000700080009080B080C080D</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.540065100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926380" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000080E080F0826082708280829083B003C003D003E</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.540133900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926380" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000003F004000410042004300440045084608470848</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.550832600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b078-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.550849300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B00170004005230000849084A084B084C084D084E084F085008510852</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.550943000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B00170004005230000849084A084B084C084D084E084F085008510852</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.551781400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b178-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.551792800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">21</Data>
+		<Data Name="PDU_Length">17</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">25</Data>
+		<Data Name="Data">0x010E1500110004005230000853085408A808A908AA08AB08FE</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.551866900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">21</Data>
+		<Data Name="PDU_Length">17</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">25</Data>
+		<Data Name="Data">0x010E1500110004005230000853085408A808A908AA08AB08FE</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.552771400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b278-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926395" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.565779100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b378-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926410" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:05.580789100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-b478-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392926425" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.077784800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="0" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.083613700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="8" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.089485700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="2" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.096669100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="41104" ProcessorID="7" KernelTime="15" UserTime="30" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>262</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.103850700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="1688" ThreadID="49832" ProcessorID="6" KernelTime="270" UserTime="315" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="Num_HCI_Packets">       1</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#27491;&#22312;&#23558; L2CAP &#25968;&#25454;&#21253;&#20998;&#27573;&#20026; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.140896100+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="8" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000B5005D0400050006000700080009000B000C000D</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.140928900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="8" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000000E000F0026002700280029003B003C003D003E</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.140938400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="4" ThreadID="1016" ProcessorID="8" KernelTime="26220" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000003F004000410042004300440045004600470048</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.140974900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="42368" ThreadID="35692" ProcessorID="0" KernelTime="0" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000B5005D0400050006000700080009000B000C000D</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.141035600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392929035" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000000E000F0026002700280029003B003C003D003E</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.141103600+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392929035" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B0017000400523000003F004000410042004300440045004600470048</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.150784900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-907b-298ac08ddd01}" />
+		<Execution ProcessID="25872" ThreadID="2072" ProcessorID="0" KernelTime="60090" UserTime="7950" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.150799900+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="25872" ThreadID="2072" ProcessorID="0" KernelTime="60090" UserTime="7950" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B00170004005230000049004A004B004C004D004E004F005000510052</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.150858800+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="16648" ThreadID="18752" ProcessorID="0" KernelTime="506550" UserTime="632520" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">27</Data>
+		<Data Name="PDU_Length">23</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">31</Data>
+		<Data Name="Data">0x010E1B00170004005230000049004A004B004C004D004E004F005000510052</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.151770000+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-917b-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392929035" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.151777400+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392929035" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">0</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">21</Data>
+		<Data Name="PDU_Length">17</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">25</Data>
+		<Data Name="Data">0x010E1500110004005230000053005400A800A900AA00AB00FE</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>263</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x4000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.151833300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-000c-2026-7189c08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392929035" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="SentStatus">1</Data>
+		<Data Name="Connection_Handle">0xE01</Data>
+		<Data Name="Packet_Boundary_Flag">0x0</Data>
+		<Data Name="Broadcast_Flag">0x0</Data>
+		<Data Name="Buffer_Length">21</Data>
+		<Data Name="PDU_Length">17</Data>
+		<Data Name="Channel_ID">0x4</Data>
+		<Data Name="Code">0x0</Data>
+		<Data Name="Identifier">0x0</Data>
+		<Data Name="Signal_Length">0</Data>
+		<Data Name="Data_Length">25</Data>
+		<Data Name="Data">0x010E1500110004005230000053005400A800A900AA00AB00FE</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Message>&#20889;&#20837; HCI &#25968;&#25454;&#21253; </Message>
+		<Channel>Microsoft-Windows-BTH-BTHPORT/HCI</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.165796300+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-937b-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392929050" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.166772700+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-947b-298ac08ddd01}" />
+		<Execution ProcessID="35976" ThreadID="46720" ProcessorID="0" KernelTime="285" UserTime="60" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+<Event xmlns="http://schemas.microsoft.com/win/2004/08/events/event">
+	<System>
+		<Provider Name="Microsoft-Windows-BTH-BTHPORT" Guid="{8a1f9517-3a8c-4a9e-a018-4f17a200f277}" />
+		<EventID>402</EventID>
+		<Version>0</Version>
+		<Level>4</Level>
+		<Task>0</Task>
+		<Opcode>0</Opcode>
+		<Keywords>0x8000000000000000</Keywords>
+		<TimeCreated SystemTime="2026-12-23T10:17:09.167775500+07:59" />
+		<Correlation ActivityID="{897125f3-8dc0-0000-957b-298ac08ddd01}" />
+		<Execution ProcessID="0" ThreadID="0" ProcessorID="0" KernelTime="392929050" UserTime="0" />
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+		<Computer />
+	</System>
+	<EventData>
+		<Data Name="CommandPacketsAllowed">1</Data>
+		<Data Name="AclWriteCredits">4</Data>
+		<Data Name="BIP_Type">2</Data>
+		<Data Name="BIP_DataLen">       7</Data>
+		<Data Name="BIP_Data">0x130501010E0100</Data>
+	</EventData>
+	<RenderingInfo Culture="zh-CN">
+		<Level>&#20449;&#24687; </Level>
+		<Opcode>Info </Opcode>
+		<Channel>Microsoft-Windows-BTH-HCI/HCIRAW</Channel>
+	</RenderingInfo>
+</Event>
+</Events>

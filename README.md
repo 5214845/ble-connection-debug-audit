@@ -10,6 +10,10 @@ This public repository contains an evidence package for independent review of an
 
 Source snapshots are copied verbatim from their recorded commits. Existing identifiers and log strings remain unchanged to preserve source fidelity.
 
+## Public source snapshot package
+
+The complete Run 4 and Run 5 source files needed for the firmware-side review are copied into `source/run4/` and `source/run5/`. Reviewers must use only these public copies; they do not need and must not be asked to access any other repository. See [`source/SOURCE_SNAPSHOT_MANIFEST.md`](source/SOURCE_SNAPSHOT_MANIFEST.md) for exact source commits, per-file blob hashes, and the Run 4/Run 5 comparison. The only source file changed between those two firmware commits is `src/hid/BleTransport.cpp` (3 additions, 2 deletions).
+
 ## Original firmware provenance
 
 | Version | Source commit | Actions run | Artifact ID | Size | SHA-256 |
@@ -25,7 +29,23 @@ Hashes are for the original firmware images extracted from their respective Acti
 - These observations do not identify whether a disconnect is initiated by the peripheral, the host, or a link supervision timeout.
 - Run 5 changes the connection-filter setting in the BLE advertising path. This is not equivalent to disabling bonding or security.
 
-See `tasks/INDEPENDENT_AUDIT_TASK.md` and `reports/OBSERVED_BEHAVIOR.md`.
+See `tasks/INDEPENDENT_AUDIT_TASK.md`, `tasks/INDEPENDENT_AUDIT_TASK_2026-12-23.md`, and `reports/OBSERVED_BEHAVIOR.md`.
 
-## Firmware payload status
-The original image hashes and immutable Actions artifact IDs are recorded above. The original binary payloads have not yet been committed to this repository; the available GitHub connection can retrieve the artifacts but does not expose a direct binary-asset upload operation. Source and audit materials are being added first.
+## Windows ETW evidence
+Windows ETW XML exports from the user's BLE disconnect investigation are stored under `evidence/windows-etw/`. The set includes the initial provider captures, the full exports, the second multi-provider capture, the later `TB_PORT3_disconnect.xml` export, and the additional `TB_PORT5_disconnect.xml` / `TB_USB5_disconnect.xml` exports. See `reports/ETW_FINDINGS_2026-12-23.md` and `reports/ETW_FINDINGS_2026-12-23_RUN5_ADDENDUM.md` for provenance, capture summaries, and interpretation limits.
+
+The PORT5 event-level parse identifies 57 LE Extended Create Connection commands, 57 successful LE Enhanced Connection Complete events, and 57 HCI Disconnection Complete events (handle `0x0E01`, reason `0x3E`). Fifty-six observed connection lifetimes are 76–91 ms (median 82 ms). This establishes rapid connection churn in this capture, not the separate reported long-running-session disconnect root cause. The reason `0x3E` following a successful connection-complete event needs independent protocol/controller interpretation.
+
+The USB5 capture contains one BTHUSB controller-information event reporting Intel USB vendor/device IDs `0x8087:0x0029` and selective suspend enabled. It does not record an actual suspend, resume, removal, or controller reset.
+
+The XML `LogFileNameString` field was reduced to the capture filename to avoid publishing the user's local desktop path; event payloads and timestamps were retained. The original ETL binaries are not included.
+
+## Independent audit entry point
+For the Windows disconnect symptom and the later PORT5 capture, start with `tasks/INDEPENDENT_AUDIT_TASK_2026-12-23.md`. It supplements the broader Run 4 / Run 5 source audit in `tasks/INDEPENDENT_AUDIT_TASK.md`.
+
+## Android BLE APK handshake evidence
+
+A distilled evidence package for independent analysis of the Android application's FFF2 first-stage handshake is available at [`evidence/android-ble/ANDROID_BLE_APK_STATIC_ANALYSIS_EVIDENCE.md`](evidence/android-ble/ANDROID_BLE_APK_STATIC_ANALYSIS_EVIDENCE.md). It records the Java parser field offsets, version gate, model-map findings, Native challenge call path, asset lookup behavior, and Run 7 / Run 8 observations. The original APK, decompilation tree, native libraries, and proprietary assets are not included.
+
+
+The corresponding execution brief for an independent, read-only APK audit is [`evidence/android-ble/ANDROID_BLE_APK_STATIC_AUDIT_TASK.md`](evidence/android-ble/ANDROID_BLE_APK_STATIC_AUDIT_TASK.md). Auditors should follow this task brief, read the evidence package first, and submit a separately named Markdown report under `reports/android-ble/`.
