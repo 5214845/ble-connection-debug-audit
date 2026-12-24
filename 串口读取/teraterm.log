@@ -1,0 +1,1023 @@
+�%�	���Q�9��
+��	�1���J9(͌ȭ
+���HL19�!0��
+Ȍ9H��:
+ވ	_���uN��!�����F!����@�N)�倂�J�9mƅ)��)p�N̴99(���	H9�G�H9�g�
+���
+�)�H��HԔ
+!�!�1�LF8H�ʋNESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x28 (SPI_FAST_FLASH_BOOT)
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fce2820,len:0x10cc
+load:0x403c8700,len:0xc2c
+load:0x403cb700,len:0x30b0
+entry 0x403c88b8
+[BOOT][INFO] UART0_READY baud=115200 rx=GPIO44 tx=GPIO43
+[BOOT][INFO] TourBox Elite Plus standalone firmware starting
+[USB][INFO] descriptor product=TourBox Elite Plus VID=C251 PID=2005
+[USB][INFO] CDC initialization ready
+[TourBox] DIS firmware revision advertised as 2.4
+[TourBox] FFF0 service ready (FFF1 notify, FFF2 write, FFF5 notify)
+[BLE][INFO] FFF0 service ready; FFF1 notify, FFF2 write, FFF5 notify
+[BLE][INFO] BLE stack initialized; existing bonds=1
+[Navio] BLE advertising start ok
+[BLE][INFO] NimBLE and TourBox FFF0 service initialization requested
+[WIFI][INFO] configuration AP ready; SSID=Navio-Config IP=192.168.4.1
+[WIFI][INFO] HTTP LED configuration server ready on port 80
+[BOOT][INFO] application tasks started
+[TourBox] connection accepted
+[BLE][INFO] TourBox BLE peer connected
+[BLE][INFO] connected handle=1
+[TourBox] FFF1 notify enabled (CCCD=0001)
+[TourBox] FFF2 RX len=8 data=55 00 07 88 94 00 1A FE
+[TourBox] unlock command accepted (static prototype response)
+[BLE-55][INFO] unlock request accepted; sending 26-byte 02/04 response
+[BLE][INFO] FFF1 TX unlock-response len=26 result=ok
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] CFG1 accepted (1/5)
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] CFG2 accepted (2/5)
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] CFG3 accepted (3/5)
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] CFG4 accepted (4/5)
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] CFG5 accepted (5/5)
+[TourBox] initialization gate open; input notifications enabled
+[BLE-CONFIG][INFO] five configuration chunks accepted; FFF1 input enabled
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 0A 05 0A 06 0A 07 0A 08 0A 09 09 0B 09 0C 09 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=09 0E 09 0F 08 26 09 27 09 28 09 29 09 3B 0A 3C 0A 3D 0A 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=0A 3F 0A 40 0A 41 0A 42 0A 43 0A 44 0A 45 09 46 09 47 09 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=09 49 09 4A 09 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 02 05 00 06 00 07 00 08 00 09 01 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 0A 05 0A 06 0A 07 0A 08 0A 09 09 0B 09 0C 09 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=09 0E 09 0F 08 26 09 27 09 28 09 29 09 3B 0A 3C 0A 3D 0A 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=0A 3F 0A 40 0A 41 0A 42 0A 43 0A 44 0A 45 09 46 09 47 09 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=09 49 09 4A 09 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 02 05 00 06 00 07 00 08 00 09 01 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 0A 05 0A 06 0A 07 0A 08 0A 09 09 0B 09 0C 09 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=09 0E 09 0F 08 26 09 27 09 28 09 29 09 3B 0A 3C 0A 3D 0A 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=0A 3F 0A 40 0A 41 0A 42 0A 43 0A 44 0A 45 09 46 09 47 09 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=09 49 09 4A 09 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF1 notify disabled (CCCD=0000)
+[BLE][INFO] disconnected handle=1 reason=520
+[Navio] BLE advertising start ok
+[Navio] BLE advertising start ok
+[TourBox] connection accepted
+[BLE][INFO] TourBox BLE peer connected
+[BLE][INFO] connected handle=1
+[TourBox] FFF1 notify enabled (CCCD=0001)
+[TourBox] FFF2 RX len=8 data=55 00 07 88 94 00 1A FE
+[TourBox] unlock command accepted (static prototype response)
+[BLE-55][INFO] unlock request accepted; sending 26-byte 02/04 response
+[BLE][INFO] FFF1 TX unlock-response len=26 result=ok
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 02 05 00 06 00 07 00 08 00 09 01 0B 00 0C 00 0D
+[TourBox] CFG1 accepted (1/5)
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] CFG2 accepted (2/5)
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] CFG3 accepted (3/5)
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] CFG4 accepted (4/5)
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] CFG5 accepted (5/5)
+[TourBox] initialization gate open; input notifications enabled
+[BLE-CONFIG][INFO] five configuration chunks accepted; FFF1 input enabled
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 0A 05 0A 06 0A 07 0A 08 0A 09 09 0B 09 0C 09 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=09 0E 09 0F 08 26 09 27 09 28 09 29 09 3B 0A 3C 0A 3D 0A 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=0A 3F 0A 40 0A 41 0A 42 0A 43 0A 44 0A 45 09 46 09 47 09 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=09 49 09 4A 09 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 02 05 00 06 00 07 00 08 00 09 01 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 0A 05 0A 06 0A 07 0A 08 0A 09 09 0B 09 0C 09 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=09 0E 09 0F 08 26 09 27 09 28 09 29 09 3B 0A 3C 0A 3D 0A 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=0A 3F 0A 40 0A 41 0A 42 0A 43 0A 44 0A 45 09 46 09 47 09 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=09 49 09 4A 09 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 02 05 00 06 00 07 00 08 00 09 01 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 0A 05 0A 06 0A 07 0A 08 0A 09 09 0B 09 0C 09 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=09 0E 09 0F 08 26 09 27 09 28 09 29 09 3B 0A 3C 0A 3D 0A 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=0A 3F 0A 40 0A 41 0A 42 0A 43 0A 44 0A 45 09 46 09 47 09 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=09 49 09 4A 09 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 02 05 00 06 00 07 00 08 00 09 01 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 0A 05 0A 06 0A 07 0A 08 0A 09 09 0B 09 0C 09 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=09 0E 09 0F 08 26 09 27 09 28 09 29 09 3B 0A 3C 0A 3D 0A 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=0A 3F 0A 40 0A 41 0A 42 0A 43 0A 44 0A 45 09 46 09 47 09 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=09 49 09 4A 09 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 02 05 00 06 00 07 00 08 00 09 01 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 0A 05 0A 06 0A 07 0A 08 0A 09 09 0B 09 0C 09 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=09 0E 09 0F 08 26 09 27 09 28 09 29 09 3B 0A 3C 0A 3D 0A 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=0A 3F 0A 40 0A 41 0A 42 0A 43 0A 44 0A 45 09 46 09 47 09 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=09 49 09 4A 09 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 02 05 00 06 00 07 00 08 00 09 01 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 0A 05 0A 06 0A 07 0A 08 0A 09 09 0B 09 0C 09 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=09 0E 09 0F 08 26 09 27 09 28 09 29 09 3B 0A 3C 0A 3D 0A 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=0A 3F 0A 40 0A 41 0A 42 0A 43 0A 44 0A 45 09 46 09 47 09 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=09 49 09 4A 09 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 02 05 00 06 00 07 00 08 00 09 01 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 0A 05 0A 06 0A 07 0A 08 0A 09 09 0B 09 0C 09 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=09 0E 09 0F 08 26 09 27 09 28 09 29 09 3B 0A 3C 0A 3D 0A 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=0A 3F 0A 40 0A 41 0A 42 0A 43 0A 44 0A 45 09 46 09 47 09 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=09 49 09 4A 09 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 02 05 00 06 00 07 00 08 00 09 01 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 0A 05 0A 06 0A 07 0A 08 0A 09 09 0B 09 0C 09 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=09 0E 09 0F 08 26 09 27 09 28 09 29 09 3B 0A 3C 0A 3D 0A 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=0A 3F 0A 40 0A 41 0A 42 0A 43 0A 44 0A 45 09 46 09 47 09 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=09 49 09 4A 09 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 05 05 05 06 05 07 05 08 05 09 04 0B 04 0C 04 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=04 0E 04 0F 05 26 04 27 04 28 04 29 04 3B 05 3C 05 3D 05 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=05 3F 05 40 05 41 05 42 05 43 05 44 05 45 04 46 04 47 04 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=04 49 04 4A 04 4B 05 4C 05 4D 05 4E 05 4F 05 50 05 51 05 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=05 53 05 54 05 A8 05 A9 05 AA 05 AB 05 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 05 05 05 06 05 07 05 08 05 09 04 0B 04 0C 04 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=04 0E 04 0F 05 26 04 27 04 28 04 29 04 3B 05 3C 05 3D 05 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=05 3F 05 40 05 41 05 42 05 43 05 44 05 45 04 46 04 47 04 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=04 49 04 4A 04 4B 05 4C 05 4D 05 4E 05 4F 05 50 05 51 05 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=05 53 05 54 05 A8 05 A9 05 AA 05 AB 05 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 05 05 05 06 05 07 05 08 05 09 04 0B 04 0C 04 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=04 0E 04 0F 05 26 04 27 04 28 04 29 04 3B 05 3C 05 3D 05 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=05 3F 05 40 05 41 05 42 05 43 05 44 05 45 04 46 04 47 04 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=04 49 04 4A 04 4B 05 4C 05 4D 05 4E 05 4F 05 50 05 51 05 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=05 53 05 54 05 A8 05 A9 05 AA 05 AB 05 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 05 05 05 06 05 07 05 08 05 09 04 0B 04 0C 04 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=04 0E 04 0F 05 26 04 27 04 28 04 29 04 3B 05 3C 05 3D 05 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=05 3F 05 40 05 41 05 42 05 43 05 44 05 45 04 46 04 47 04 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=04 49 04 4A 04 4B 05 4C 05 4D 05 4E 05 4F 05 50 05 51 05 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=05 53 05 54 05 A8 05 A9 05 AA 05 AB 05 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 08 05 08 06 08 07 08 08 08 09 08 0B 08 0C 08 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=08 0E 08 0F 08 26 08 27 08 28 08 29 08 3B 08 3C 08 3D 08 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=08 3F 08 40 08 41 08 42 08 43 08 44 08 45 08 46 08 47 08 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=08 49 08 4A 08 4B 08 4C 08 4D 08 4E 08 4F 08 50 08 51 08 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=08 53 08 54 08 A8 08 A9 08 AA 08 AB 08 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 00 05 00 06 00 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 00 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 01 06 01 07 01 08 01 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 01 3C 01 3D 01 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=01 3F 01 40 01 41 01 42 01 43 01 44 01 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 01 4C 01 4D 01 4E 01 4F 01 50 01 51 01 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=01 53 01 54 01 A8 01 A9 01 AA 01 AB 01 FE
+[TourBox] duplicate CFG5
+[TourBox] FFF2 RX len=20 data=B5 00 5D 04 01 05 00 06 01 07 00 08 00 09 00 0B 00 0C 00 0D
+[TourBox] duplicate CFG1
+[TourBox] FFF2 RX len=20 data=00 0E 00 0F 01 26 00 27 00 28 00 29 00 3B 00 3C 00 3D 00 3E
+[TourBox] duplicate CFG2
+[TourBox] FFF2 RX len=20 data=00 3F 00 40 00 41 00 42 00 43 00 44 00 45 00 46 00 47 00 48
+[TourBox] duplicate CFG3
+[TourBox] FFF2 RX len=20 data=00 49 00 4A 00 4B 00 4C 00 4D 00 4E 00 4F 00 50 00 51 00 52
+[TourBox] duplicate CFG4
+[TourBox] FFF2 RX len=14 data=00 53 00 54 00 A8 00 A9 00 AA 00 AB 00 FE
+[TourBox] duplicate CFG5
