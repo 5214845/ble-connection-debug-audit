@@ -37,3 +37,23 @@ The source files were fetched from the exact commits above and copied without ed
 ## Reviewer instruction
 
 Do not follow links to the source repositories and do not request access to them. The audit package is intentionally self-contained at the source-file level. If a required dependency or runtime file is missing, report the exact missing path and why it is necessary; do not assume it can be fetched elsewhere.
+
+
+## Additional source snapshot — TourBox Elite Plus BLE audit
+
+- Source repository: `5214845/navio`
+- Source branch: `experiment/android-ble-elite-plus`
+- Exact source commit: `d155fa6b9c9cc7cd9a57271be48a3ccf2c20feaa`
+- Snapshot directory: `source/navio_d155fa6/`
+- The six files below were fetched from the exact commit above and copied verbatim. Their original Git blob SHAs are recorded for integrity verification.
+
+| Public audit path | Original source path | Original Git blob SHA |
+|---|---|---|
+| `source/navio_d155fa6/src/hid/BleTransport.cpp` | `src/hid/BleTransport.cpp` | `ef36d685d48ffe952e0c76851be5d7d13f92cb81` |
+| `source/navio_d155fa6/src/hid/BleTransport.h` | `src/hid/BleTransport.h` | `7a1f397cfe981f7b6e9ca100bc8021f30912a266` |
+| `source/navio_d155fa6/src/hid/TourBoxBleCompat.cpp` | `src/hid/TourBoxBleCompat.cpp` | `8ce0339e832123d6f74e906bd63b4338a9417941` |
+| `source/navio_d155fa6/src/hid/TourBoxBleCompat.h` | `src/hid/TourBoxBleCompat.h` | `0aa9ce67cb487ff482ab0db61459ced75925a6e9` |
+| `source/navio_d155fa6/src/hid/BleBondManager.h` | `src/hid/BleBondManager.h` | `48e183cc308c8b48aaa3c52215ce5bcf8d700311` |
+| `source/navio_d155fa6/platformio.ini` | `platformio.ini` | `0df1faa22e00794fc79915feab20fd8edcce9529` |
+
+This is a separate source snapshot from the Run 4 / Run 5 baseline package above. It must not be treated as a firmware artifact or as a replacement for the original source repository. Reviewers can perform this review entirely from the public copies in this repository.
