@@ -4,6 +4,7 @@ This public repository contains an evidence package for independent review of an
 
 ## Scope
 - Run 4 and Run 5 firmware provenance.
+- TourBox Elite Plus BLE transport and compatibility source snapshot at `source/navio_d155fa6/`.
 - BLE transport implementation and shared integration source.
 - User-observed multi-host connection and long-running disconnect behavior.
 - Independent audit questions and evidence requirements.
@@ -12,7 +13,7 @@ Source snapshots are copied verbatim from their recorded commits. Existing ident
 
 ## Public source snapshot package
 
-The complete Run 4 and Run 5 source files needed for the firmware-side review are copied into `source/run4/` and `source/run5/`. Reviewers must use only these public copies; they do not need and must not be asked to access any other repository. See [`source/SOURCE_SNAPSHOT_MANIFEST.md`](source/SOURCE_SNAPSHOT_MANIFEST.md) for exact source commits, per-file blob hashes, and the Run 4/Run 5 comparison. The only source file changed between those two firmware commits is `src/hid/BleTransport.cpp` (3 additions, 2 deletions).
+The complete Run 4 and Run 5 source files needed for the firmware-side review are copied into `source/run4/` and `source/run5/`. Reviewers must use only these public copies; they do not need and must not be asked to access any other repository. See [`source/SOURCE_SNAPSHOT_MANIFEST.md`](source/SOURCE_SNAPSHOT_MANIFEST.md) for exact source commits and per-file blob hashes for all snapshots, plus the Run 4/Run 5 comparison. The separate TourBox Elite Plus snapshot from `5214845/navio` commit `d155fa6b9c9cc7cd9a57271be48a3ccf2c20feaa` is stored under `source/navio_d155fa6/`. The only source file changed between those two firmware commits is `src/hid/BleTransport.cpp` (3 additions, 2 deletions).
 
 ## Original firmware provenance
 
